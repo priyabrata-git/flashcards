@@ -1,0 +1,14 @@
+{
+  "topic": "example",
+  "cards": [
+    {
+      "id": "sample-1",
+      "title": "Example Card",
+      "facts": {
+        "Objective": "What this thing is, in one line",
+        "Host / When": "Host place and year",
+        "Memory trick": "A hook built from this card's own data"
+      }
+    }
+  ]
+}
