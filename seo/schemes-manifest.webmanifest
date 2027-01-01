@@ -1,0 +1,37 @@
+{
+  "name": "GK Flashcards — Banking, SSC & Railway",
+  "short_name": "GK Flashcards",
+  "description": "1,359 GK flashcards for Banking, SSC & Railway exams — schemes, GI tags, UNESCO & sports, with spoken audio, recap quizzes & Wrapped.",
+  "id": "/schemes",
+  "start_url": "/schemes",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07090c",
+  "theme_color": "#07090c",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "lang": "en-IN",
+  "categories": [
+    "education",
+    "productivity"
+  ]
+}
